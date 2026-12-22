@@ -539,56 +539,18 @@
             </div>
 
             <div class="contact-form-wrapper">
-              <form id="contactForm" class="contact-form">
-                <div class="form-group">
-                  <label for="name" class="form-label">Nombre completo</label>
-                  <input
-                    type="text"
-                    id="name"
-                    name="name"
-                    class="form-input"
-                    placeholder="Tu nombre"
-                    required
-                  />
-                  <span class="form-error" id="nameError"></span>
-                </div>
-
-                <div class="form-group">
-                  <label for="email" class="form-label"
-                    >Correo electrónico</label
-                  >
-                  <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    class="form-input"
-                    placeholder="tu@correo.com"
-                    required
-                  />
-                  <span class="form-error" id="emailError"></span>
-                </div>
-
-                <div class="form-group">
-                  <label for="message" class="form-label">Mensaje</label>
-                  <textarea
-                    id="message"
-                    name="message"
-                    class="form-textarea"
-                    placeholder="Contanos sobre tu proyecto o necesidad..."
-                    rows="5"
-                    required
-                  ></textarea>
-                  <span class="form-error" id="messageError"></span>
-                </div>
-
-                <button
-                  type="submit"
-                  class="btn btn-primary btn-lg btn-glow w-full"
-                >
-                  <i data-lucide="send"></i>
-                  Enviar mensaje
-                </button>
-              </form>
+              <div class="contact-form">
+                <h3>Solicitá una cotización</h3>
+                <p>Elegí cómo querés contactarnos y contanos sobre tu proyecto.</p>
+                <a href="https://wa.me/50377926261" target="_blank" rel="noopener" class="btn btn-primary btn-lg btn-glow w-full">
+                  <i data-lucide="message-circle" aria-hidden="true"></i>
+                  Escribir por WhatsApp
+                </a>
+                <a href="mailto:hola@devdomainmasters.com" class="btn btn-outline btn-lg w-full">
+                  <i data-lucide="mail" aria-hidden="true"></i>
+                  Escribir por correo
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -652,11 +614,7 @@
     </footer>
 
     <!-- Toast Notification -->
-    <div class="toast hidden" id="toast">
-      <i data-lucide="check-circle" class="toast-icon"></i>
-      <span class="toast-message">Mensaje enviado correctamente</span>
-    </div>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=contacto"></script>
   </body>
 </html>
